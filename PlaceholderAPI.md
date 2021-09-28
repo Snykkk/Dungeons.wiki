@@ -3,7 +3,11 @@ These are the PlaceholderAPI placeholders for Dungeons plugin. They are included
 # Placeholder
 ***
 
-%dungeon_scores%
-%dungeon_wins%
-%dungeon_closes%
-%dungeon_played
+### Statistics placeholders
+%dungeon_scores% : Shows your scores
+
+%dungeon_wins% : Shows your wins
+
+%dungeon_closes% : Shows your closes
+
+%dungeon_played% : Shows your played dungeon count
