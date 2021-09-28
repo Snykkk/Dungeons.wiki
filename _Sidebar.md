@@ -2,6 +2,7 @@
     * [Overview](https://github.com/Snykkk/Dungeons/wiki/Overview)
 
 * Setup
+    * [Type & Object](https://github.com/Snykkk/Dungeons/wiki/Type-and-Object)
     * [Tutorial Video](https://github.com/Snykkk/Dungeons/wiki/Tutorial-Video)
     * [Ingame Setup]()
     * [File Setup]()
