@@ -5,7 +5,7 @@
     * [Tutorial Video]()
     * [Ingame Setup]()
     * [File Setup]()
-    * [Commands & Permissions]()
+    * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
 * PlaceholderAPI
 * Development
     * [API]()
