@@ -54,7 +54,7 @@ Description: Kill mobs with certain amount
 ***
 
 ### Type: wall-break
-Object: `BlockType;HealthBlock;world x y z;Radius`
+Object: `BlockType;BlockHealth;world x y z;Radius`
 
 Example: `Object: OBSIDIAN;10;world 383.465 72 -1215.511;5`
 
