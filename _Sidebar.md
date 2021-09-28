@@ -1,5 +1,13 @@
-* Dungeon RPG
-    * [Commands and Permission](https://github.com/Snykkk/DungeonRPG-Wiki/wiki/Commands-and-Permission)
+* Home
+    * [Overview](https://github.com/Snykkk/Dungeons/wiki/Overview)
 
 * Setup
-    * [Type and Object](https://github.com/Snykkk/DungeonRPG-Wiki/wiki/Type-and-Object)
+    * [Tutorial Video]()
+    * [Ingame Setup]()
+    * [File Setup]()
+    * [Commands & Permissions]()
+* PlaceholderAPI
+* Development
+    * [API]()
+* Support
+    * [Discord]()
