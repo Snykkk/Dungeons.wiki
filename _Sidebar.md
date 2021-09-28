@@ -6,7 +6,7 @@
     * [Ingame Setup]()
     * [File Setup]()
     * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
-* [PlaceholderAPI]()
+* [PlaceholderAPI](https://github.com/Snykkk/Dungeons/wiki/PlaceholderAPI)
 * Development
     * [API]()
 * Support
