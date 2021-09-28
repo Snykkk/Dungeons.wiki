@@ -8,6 +8,6 @@
     * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
 * [PlaceholderAPI](https://github.com/Snykkk/Dungeons/wiki/PlaceholderAPI)
 * Development
-    * [API]()
+    * [API](https://github.com/Snykkk/Dungeons/wiki/API)
 * Support
     * [Discord]()
