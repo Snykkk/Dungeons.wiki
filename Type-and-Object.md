@@ -1,53 +1,97 @@
-### interact-npc
-Object: <ID NPC>
+### Type: talk-npc
+Object: `NPC-ID`
 
-Description: Interact with npc by right-click
+Example: `NPC-ID 1` **->** `Object: 1`
+
+`talk-msg:`
+> `'- &a[Snykkk NPC] &fHi!'`
+
+> `'- &a[Snykkk NPC] &fI have a quest for you.'`
+
+> `'- &a[Snykkk NPC] &fGood luck!'`
+***
+
+
+Description: Talk npc message
+
+Required: Citizens Plugin
+***
+
+### Type: deliver-item
+Object: `NPC-ID;Type;Item;Amount`
+
+Type list: `dungeon, mythicmobs, material, displayname`
+* Dungeon Type (Use item in item.yml file). Example: `Object: 1;dungeon;test_item;16`
+* MythicMobs Type (MythicMobs Item ID - Required MythicMobs plugin). Example: `Object: 1;mythicmobs;mmitem_test;32`
+* Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Example: `Object: 1;material;APPLE;12`
+* Displayname (Item custom name). Example: `Object: 1;displayname;&aDiamond Coin;64`
+
+Description: Deliver item to npc
+
+Required: Citizens Plugin
 
 ***
 
-### deliver-item
-Object: <ID NPC>;<Mythicmobs Item Id>;<Amount>
+### Type: reach-location
+Object: `world x y z;radius;location name`
 
-Description: Deliver to npc item with amount as your write
-
-***
-
-### reach-location
-Object: world x y z;<radius>;<location name>
+Example: `Object: world -105 64 233;5;&aSteve's house`
 
 Description: Go to required location
 
 ***
 
-### kill-mob
-Object: <Mythicmobs Mob Id>;<Amount>
+### Type: kill-mob
+Object: `Type;Mob;Amount`
 
-Description: Kill the required amount of mobs
+Type list: `mythicmobs, mobtype, displayname`
+* MythicMobs Type (MythicMobs Mob ID - Required MythicMobs plugin). Example: `Object: mythicmobs;SkeletonKing;12`
+* MobType (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). Example: `Object: mobtype;ZOMBIE;20`
+* Displayname (Mob custom name). Example: `Object: displayname;&cWeek Zombie;15`
+
+Description: Kill mobs with certain amount
 
 ***
 
-### interact-block
-Object: world x y z;<radius>;<Block Material>
+### Type: wall-break
+Object: `BlockType;HealthBlock;world x y z;Radius`
+
+Example: `Object: OBSIDIAN;10;world 383.465 72 -1215.511;5`
+
+Description: Give a block type with certain health in radius 'world x y z'
+
+***
+
+### Type: key-box
+Object: `world x y z;Type;Item`
+
+Type list: `mythicmobs, dungeon, material`
+* Dungeon Type (Use item in item.yml file). Example: `Object: world -102 64 204;dungeon;test_item`
+* MythicMobs Type (MythicMobs Item ID - Required MythicMobs plugin). Example: `Object: world -102 64 204;mythicmobs;mmitem_test`
+* Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Example: `Object: world -102 64 204;material;APPLE`
 
 Description: 
 
 ***
 
-### unlock-door
-Object: <door id>;1
+### Type: unlock-shift / unlock-right / unlock-left
+Object: `world x y z;Item Type;Item Key;Material Block`
 
-Description:
+Type list: `dungeon, mythicmobs, material, displayname`
+* Dungeon Type (Use item in item.yml file). Example: `Object: world -102 64 204;dungeon;key_item;OBSIDIAN`
+* MythicMobs Type (MythicMobs Item ID - Required MythicMobs plugin). Example: `Object: world -102 64 204;mythicmobs;mmitem_key;OBSIDIAN`
+* Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Example: `Object: world -102 64 204;material;TRIPWIRE_HOOK;OBSIDIAN`
+* Displayname (Item custom name). Example: `Object: world -102 64 204;displayname;&aKey Unlock;OBSIDIAN`
+
+Description: 
 
 ***
 
-### break-wall
-Object: <wall id>;1
+### Type: interact-block
+Object: `world x y z;Radius;Material Block`
 
-Description:
+Example: `Object: world -203 54 354;5;DIAMOND_BLOCK`
+
+Description: 
 
 ***
-
-### find-key
-Object: <key id>;1
-
-Description
