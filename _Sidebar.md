@@ -2,11 +2,11 @@
     * [Overview](https://github.com/Snykkk/Dungeons/wiki/Overview)
 
 * Setup
-    * [Tutorial Video]()
+    * [Tutorial Video](https://github.com/Snykkk/Dungeons/wiki/Tutorial-Video)
     * [Ingame Setup]()
     * [File Setup]()
     * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
-* PlaceholderAPI
+* PlaceholderAPI()
 * Development
     * [API]()
 * Support
