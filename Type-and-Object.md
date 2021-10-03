@@ -62,13 +62,8 @@ Description: Give a block type with certain health in radius 'world x y z'
 
 ***
 
-### Type: key-box
-Object: `world x y z;Type;Item`
-
-Type list: `mythicmobs, dungeon, material`
-* Dungeon Type (Use item in item.yml file). Example: `Object: world -102 64 204;dungeon;test_item`
-* MythicMobs Type (MythicMobs Item ID - Required MythicMobs plugin). Example: `Object: world -102 64 204;mythicmobs;mmitem_test`
-* Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Example: `Object: world -102 64 204;material;APPLE`
+### Type: open-chest
+Object: `world x y z;Radius`
 
 Description: 
 
