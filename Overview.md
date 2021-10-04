@@ -12,8 +12,12 @@
 * Allows multiple players to play at the same time
 * Players can play the dungeon with their own items
 * Cooldown, time limits per dungeon
-
+![](https://mcfamily.vn/version/premium/supports.png)
 * MythicMobs support
 * Citizens support
 * PlaceholderAPI support
+![](https://mcfamily.vn/version/premium/images.png)
+![](https://mcfamily.vn/version/premium/setup.gif)
+![](https://mcfamily.vn/version/premium/obj.gif)
+![](https://mcfamily.vn/version/premium/type.gif)
 ![](https://mcfamily.vn/version/premium/footer.png)
