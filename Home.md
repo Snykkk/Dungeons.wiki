@@ -1,6 +1,7 @@
 ![](https://mcfamily.vn/version/premium/background.png)
 ![](https://mcfamily.vn/version/premium/info.png)
 * Official Wiki of the Dungeons Plugin
+* This is my very first premium plugin
 * [Discord Support](https://discord.gg/fKmRSnwZD6)
 ![](https://mcfamily.vn/version/premium/features.png)
 * Create custom dungeons with set goals that players must complete
