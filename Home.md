@@ -2,7 +2,6 @@
 ![](https://mcfamily.vn/version/premium/info.png)
 * Official Wiki of the Dungeons Plugin
 * [Discord Support](https://discord.gg/fKmRSnwZD6)
-* DungeonSystem supports with 1.12 and higher. However, have features that aren't available in 1.12
 ![](https://mcfamily.vn/version/premium/features.png)
 * Create custom dungeons with set goals that players must complete
 * Custom loot chests, portal, reward in dungeon
@@ -13,6 +12,7 @@
 * Players can play the dungeon with their own items
 * Cooldown, time limits per dungeon
 ![](https://mcfamily.vn/version/premium/supports.png)
+* Dungeon System supports with 1.12 and higher. However, have features that aren't available in 1.12
 * MythicMobs support
 * Citizens support
 * PlaceholderAPI support
