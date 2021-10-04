@@ -1,3 +1,5 @@
+Buy here: [https://www.mc-market.org/resources/21479/](https://www.mc-market.org/resources/21479/)
+
 ![](https://mcfamily.vn/version/premium/background.png)
 ![](https://mcfamily.vn/version/premium/info.png)
 * Official Wiki of the Dungeons Plugin
