@@ -2,8 +2,7 @@
 * Setup
     * [Type & Object](https://github.com/Snykkk/Dungeons/wiki/Type-and-Object)
     * [Tutorial Video](https://github.com/Snykkk/Dungeons/wiki/Tutorial-Video)
-    * [Ingame Setup]()
-    * [File Setup]()
+    * [Setup Video]()
     * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
 * [PlaceholderAPI](https://github.com/Snykkk/Dungeons/wiki/PlaceholderAPI)
 * Development
