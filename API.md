@@ -11,7 +11,8 @@
 * ArenaNextStageEvent
 
 ### Arena
-``Arena arena = MCFMain.getInstance().getArenas().get(id)``
+``Arena arena = ArenaManager.getArenaManager().getArena(String id)``
+``Arena arena = ArenaManager.getArenaManager().getArena(Player p)``
 
 ### Player stats
 ``SPlayer sp = SP.get(player)``
