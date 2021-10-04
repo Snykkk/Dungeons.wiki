@@ -2,7 +2,7 @@
 * `/dungeon join <dungeon>` : Joins specified dungeon.
 * `/dungeon quit` : Quits current dungeon.
 
-### Permission: dungeon.top
+### Permission: dungeon.leaderboard
 * `/dungeon top score/win/close/played` : Shows leaderboard.
 
 ### Permission: dungeon.menu
