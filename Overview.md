@@ -16,7 +16,7 @@
 * MythicMobs support
 * Citizens support
 * PlaceholderAPI support
-![](https://mcfamily.vn/version/premium/images.png)
+![](https://mcfamily.vn/version/premium/img.png)
 ![](https://mcfamily.vn/version/premium/setup.gif)
 ![](https://mcfamily.vn/version/premium/obj.gif)
 ![](https://mcfamily.vn/version/premium/type.gif)
