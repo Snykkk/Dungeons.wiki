@@ -2,13 +2,27 @@
 * `/dungeon join <dungeon>` : Joins specified dungeon.
 * `/dungeon quit` : Quits current dungeon.
 
+### Permission: dungeon.top
+* `/dungeon top score/win/close/played` : Shows leaderboard.
+
 ### Permission: dungeon.menu
 * `/dungeon menu` : Open menu dungeon list.
 
 ### Permission: dungeon.admin
 * `/da or /dungeonadmin` : Shows all the admin commands.
 * `/da create <dungeon>` : Create a new dungeon.
+* `/da remove <dungeon>` : Remove a dungeon.
 * `/da edit <dungeon>` : Edit a dungeon.
+* `/da list` : Shows all dungeon id.
+* `/da wand` : Tool to get block infomation.
+* `/da reload` : Reloads all configurations.
+* `/da help [page]` : Shows all dungeon commands.
+
 * `/da ticket` : Shows all the ticket commands.
 * * `/da ticket list` : Shows tickets list.
-* * `/da ticket give <player> [amount]` : Give player a ticket.
+* * `/da ticket give <player> <ticket_id> [amount]` : Give player a ticket.
+* * `/da ticket add <ticket_id>` : Add ticket item in your mainhand to ticket.yml.
+* `/da item` : Shows all the item commands.
+* * `/da item list` : Shows all items in item.yml.
+* * `/da item give <player> <item_id> [amount]` : Give player a item.
+* * `/da item add <item_id>` : Add item in your mainhand to items configuration (item.yml).
