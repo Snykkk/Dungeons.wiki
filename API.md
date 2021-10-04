@@ -12,6 +12,7 @@
 
 ### Arena
 ``Arena arena = ArenaManager.getArenaManager().getArena(String id)``
+
 ``Arena arena = ArenaManager.getArenaManager().getArena(Player p)``
 
 ### Player stats
