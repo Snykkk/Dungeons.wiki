@@ -11,4 +11,4 @@
 * Development
     * [API](https://github.com/Snykkk/Dungeons/wiki/API)
 * Support
-    * [Discord]()
+    * [Discord](https://discord.gg/fKmRSnwZD6)
