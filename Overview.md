@@ -6,6 +6,8 @@
 ![](https://mcfamily.vn/version/premium/features.png)
 * Create custom dungeons with set goals that players must complete
 * Custom loot chests, portal, reward in dungeon
+* Custom your items (item.yml)​
+* Can join by custom ticket (ticket.yml)​
 * Unlimited stages
 * Limited lives
 * Dungeons setup ingame (GUI)
