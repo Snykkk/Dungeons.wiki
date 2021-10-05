@@ -70,7 +70,7 @@ Description: Give a block type with certain health in radius 'world x y z'
 ### Type: open-chest
 Object: `world x y z;Radius`
 
-Description: 
+Description: Open chest at location
 
 ![](https://mcfamily.vn/version/premium/type/openchest.gif)
 ***
@@ -84,7 +84,7 @@ Type list: `dungeon, mythicmobs, material, displayname`
 * Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Example: `Object: world -102 64 204;material;TRIPWIRE_HOOK;OBSIDIAN`
 * Displayname (Item custom name). Example: `Object: world -102 64 204;displayname;&aKey Unlock;OBSIDIAN`
 
-Description: 
+Description: Unlock the door to next objective
 
 ![](https://mcfamily.vn/version/premium/type/unlockshift.gif)
 ***
@@ -94,6 +94,6 @@ Object: `world x y z;Radius;Material Block`
 
 Example: `Object: world -203 54 354;5;DIAMOND_BLOCK`
 
-Description: 
+Description: Interact with block type
 
 ***
