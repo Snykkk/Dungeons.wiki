@@ -15,6 +15,8 @@ Example: `NPC-ID 1` **->** `Object: 1`
 Description: Talk npc message
 
 Required: Citizens Plugin
+
+![](https://mcfamily.vn/version/premium/type/talknpc.gif)
 ***
 
 ### Type: deliver-item
@@ -30,6 +32,7 @@ Description: Deliver item to npc
 
 Required: Citizens Plugin
 
+![](https://mcfamily.vn/version/premium/type/deliver.gif)
 ***
 
 ### Type: reach-location
@@ -51,6 +54,7 @@ Type list: `mythicmobs, mobtype, displayname`
 
 Description: Kill mobs with certain amount
 
+![](https://mcfamily.vn/version/premium/type/killmob.gif)
 ***
 
 ### Type: wall-break
@@ -60,6 +64,7 @@ Example: `Object: OBSIDIAN;10;world 383.465 72 -1215.511;5`
 
 Description: Give a block type with certain health in radius 'world x y z'
 
+![](https://mcfamily.vn/version/premium/type/wallbreak.gif)
 ***
 
 ### Type: open-chest
@@ -67,6 +72,7 @@ Object: `world x y z;Radius`
 
 Description: 
 
+![](https://mcfamily.vn/version/premium/type/openchest.gif)
 ***
 
 ### Type: unlock-shift / unlock-right / unlock-left
@@ -80,6 +86,7 @@ Type list: `dungeon, mythicmobs, material, displayname`
 
 Description: 
 
+![](https://mcfamily.vn/version/premium/type/unlockshift.gif)
 ***
 
 ### Type: interact-block
