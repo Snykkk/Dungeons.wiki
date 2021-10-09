@@ -8,6 +8,17 @@
 ### Permission: dungeon.menu
 * `/dungeon menu` : Open menu dungeon list.
 
+### Permission: dungeon.party
+* `/party info` : Shows infomation your party.
+* `/party leave` : Leave current party.
+* `/party accept` : Accept the invitation to join the party.
+* `/party deny` : Deny the invitation to join the party.
+* `/party create` : Create a new party.
+* `/party disband` : Disband a party.
+* `/party invite <player>` : Invite players to your party.
+* `/party kick <player>` : Kick players out of your party.
+* `/party makeleader <player>` : Give the leader to players.
+
 ### Permission: dungeon.admin
 * `/da or /dungeonadmin` : Shows all the admin commands.
 * `/da create <dungeon>` : Create a new dungeon.
