@@ -1,4 +1,4 @@
-These are the PlaceholderAPI placeholders for Dungeons plugin. They are included with the plugin, so you do not have to download an expansion from the papi ecloud.
+These are the PlaceholderAPI placeholders for the Dungeons plugin. They are included with the plugin, so you do not have to download an expansion from the Papi ecloud.
 
 # Placeholder
 ***
