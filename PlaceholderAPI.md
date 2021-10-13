@@ -4,13 +4,15 @@ These are the PlaceholderAPI placeholders for Dungeons plugin. They are included
 ***
 
 ### Statistics placeholders
-`%dungeon_scores%` : Shows your scores
+`%dungeon_scores%`: Shows your scores
 
-`%dungeon_wins%` : Shows your wins
+`%dungeon_wins%`: Shows your wins
 
-`%dungeon_closes%` : Shows your closes
+`%dungeon_closes%`: Shows your closes
 
-`%dungeon_played%` : Shows your played dungeon count
+`%dungeon_played%`: Shows your played dungeon count
+
+`%dungeon_{dungeon}_delay%`: the delay is the waiting time to join the dungeon again
 
 
 ### Dungeon placeholders
@@ -19,8 +21,6 @@ These are the PlaceholderAPI placeholders for Dungeons plugin. They are included
 `%dungeon_{dungeon}_maxplayers%`: Shows the max players in the dungeon
 
 `%dungeon_{dungeon}_mapname%`: Shows the name of a dungeon map
-
-`%dungeon_{dungeon}_delay%`: the delay is the waiting time to join the dungeon again
 
 `%dungeon_{dungeon}_cooldown%`: the cooldown in the dungeon lobby
 
