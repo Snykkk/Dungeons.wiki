@@ -23,10 +23,10 @@ Required: Citizens Plugin
 Object: `NPC-ID;Type;Item;Amount`
 
 Type list: `dungeon, mythicmobs, material, displayname`
-* Dungeon Type (Use item in item.yml file). Example: `Object: 1;dungeon;test_item;16`
-* MythicMobs Type (MythicMobs Item ID - Required MythicMobs plugin). Example: `Object: 1;mythicmobs;mmitem_test;32`
-* Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Example: `Object: 1;material;APPLE;12`
-* Displayname (Item custom name). Example: `Object: 1;displayname;&aDiamond Coin;64`
+* Dungeon Type (Use item in item.yml file).
+* MythicMobs Type (MythicMobs Item ID - Required MythicMobs plugin).
+* Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+* Displayname (Item custom name).
 
 Description: Deliver item to npc
 
@@ -38,29 +38,26 @@ Required: Citizens Plugin
 ### Type: reach-location
 Object: `world x y z;radius;location name`
 
-Example: `Object: world -105 64 233;5;&aSteve's house`
-
-Description: Go to required location
+Description: Go to the required location
 
 ***
 
 ### Type: kill-mob
 Object: `Type;Mob;Amount`
 
-Type list: `mythicmobs, mobtype, displayname`
-* MythicMobs Type (MythicMobs Mob ID - Required MythicMobs plugin). Example: `Object: mythicmobs;SkeletonKing;12`
-* MobType (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). Example: `Object: mobtype;ZOMBIE;20`
-* Displayname (Mob custom name). Example: `Object: displayname;&cWeek Zombie;15`
+Type list: `dungeon, mythicmobs, mobtype, displayname`
+* Dungeon (Use dungeon mobs mobs.yml)
+* MythicMobs Type (MythicMobs Mob ID - Required MythicMobs plugin).
+* MobType (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
+* Displayname (Mob custom name).
 
-Description: Kill mobs with certain amount
+Description: Kill mobs with a certain amount
 
 ![](https://mcfamily.vn/version/premium/type/killmob.gif)
 ***
 
 ### Type: wall-break
 Object: `BlockType;BlockHealth;world x y z;Radius`
-
-Example: `Object: OBSIDIAN;10;world 383.465 72 -1215.511;5`
 
 Description: Give a block type with certain health in radius 'world x y z'
 
@@ -79,20 +76,18 @@ Description: Open chest at location
 Object: `world x y z;Item Type;Item Key;Material Block`
 
 Type list: `dungeon, mythicmobs, material, displayname`
-* Dungeon Type (Use item in item.yml file). Example: `Object: world -102 64 204;dungeon;key_item;OBSIDIAN`
-* MythicMobs Type (MythicMobs Item ID - Required MythicMobs plugin). Example: `Object: world -102 64 204;mythicmobs;mmitem_key;OBSIDIAN`
-* Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Example: `Object: world -102 64 204;material;TRIPWIRE_HOOK;OBSIDIAN`
-* Displayname (Item custom name). Example: `Object: world -102 64 204;displayname;&aKey Unlock;OBSIDIAN`
+* Dungeon Type (Use item in item.yml file).
+* MythicMobs Type (MythicMobs Item ID - Required MythicMobs plugin).
+* Material (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+* Displayname (Item custom name).
 
-Description: Unlock the door to next objective
+Description: Unlock the door to the next objective
 
 ![](https://mcfamily.vn/version/premium/type/unlockshift.gif)
 ***
 
 ### Type: interact-block
 Object: `world x y z;Radius;Material Block`
-
-Example: `Object: world -203 54 354;5;DIAMOND_BLOCK`
 
 Description: Interact with block type
 
