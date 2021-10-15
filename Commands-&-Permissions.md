@@ -28,6 +28,10 @@
 * `/da wand` : Tool to get block infomation.
 * `/da reload` : Reloads all configurations.
 * `/da help [page]` : Shows all dungeon commands.
+* `/da mob create` : Create a new mob.
+* `/da mob edit` : Open GUI to edit an available mob.
+* `/da mob remove` : Remove a mob from config.
+* `/da mob spawn` : Spawn a mob from config.
 
 * `/da ticket` : Shows all the ticket commands.
 * * `/da ticket list` : Shows tickets list.
