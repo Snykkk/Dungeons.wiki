@@ -2,5 +2,5 @@ Buy here: [https://www.mc-market.org/resources/21479/](https://www.mc-market.org
 
 ![](https://mcfamily.vn/version/premium/background.png)
 ![](https://mcfamily.vn/version/premium/info.png)
-* [Discord Support](https://discord.gg/fKmRSnwZD6)
-![](https://mcfamily.vn/version/premium/footer.png)
+* If you bought the plugin, please join [DISCORD](https://discord.gg/fKmRSnwZD6) to supported
+![](https://mcfamily.vn/version/premium/footers.png)
