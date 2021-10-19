@@ -16,7 +16,7 @@ Description: Talk npc message
 
 Required: Citizens Plugin
 
-![](https://mcfamily.vn/version/premium/type/talknpc.gif)
+![](https://mcfamily.vn/version/premium/talknpc.gif)
 ***
 
 ### Type: deliver-item
