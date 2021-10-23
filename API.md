@@ -21,3 +21,6 @@
 * `sp#getCloses()`
 * `sp#getScores()`
 * `sp#getPlayed()`
+
+
+## If you have any questions, contact me on the support channel. Thank you!
