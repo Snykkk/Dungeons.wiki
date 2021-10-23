@@ -12,7 +12,7 @@ https://youtu.be/Uhd15A1oabo
 ### Deliver Items to NPC
 https://youtu.be/Xh_IS640wlE
 
-![mob](https://mcfamily.vn/version/obj/wallkillmobchestunlock.gif)
+![](https://mcfamily.vn/version/obj/wallkillmobchestunlock.gif)
 ***
 ### Kill Mobs
 https://youtu.be/-bkwjE8jh1U
