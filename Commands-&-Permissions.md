@@ -50,3 +50,6 @@ Items and Tickets
 * * `/da item list` : Shows all items in item.yml.
 * * `/da item give <player> <item_id> [amount]` : Give player a item.
 * * `/da item add <item_id>` : Add item in your mainhand to items configuration (item.yml).
+
+
+## If you have any questions, contact me on the support channel. Thank you!
