@@ -46,3 +46,5 @@ https://youtu.be/ImKpYF6yAqg
 ***
 ### Capture
 https://youtu.be/SbktdqSEeEc
+
+## If you have any questions, contact me on the support channel. Thank you!
