@@ -33,3 +33,6 @@ These are the PlaceholderAPI placeholders for the Dungeons plugin. They are incl
 `%dungeon_{dungeon}_currentstage%`: Current stage in the dungeon
 
 `%dungeon_{dungeon}_{player}_scores%`: Current scores of players in the dungeon
+
+
+## If you have any questions, contact me on the support channel. Thank you!
