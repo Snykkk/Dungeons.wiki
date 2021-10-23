@@ -41,7 +41,7 @@ Bosses Creation
 * `/da boss remove` : Remove a boss from config.
 * `/da boss spawn` : Spawn a boss from config.
 
-
+Items and Tickets
 * `/da ticket` : Shows all the ticket commands.
 * * `/da ticket list` : Shows tickets list.
 * * `/da ticket give <player> <ticket_id> [amount]` : Give player a ticket.
