@@ -1,4 +1,4 @@
-* [Home](https://github.com/Snykkk/Dungeons/wiki/Overview)
+* [Home](https://github.com/Snykkk/Dungeons/wiki/)
 * Setup
     * [Setup Video](https://github.com/Snykkk/Dungeons/wiki/Setup-Video)
     * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
