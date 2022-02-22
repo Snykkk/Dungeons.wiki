@@ -41,15 +41,23 @@ Bosses Creation
 * `/da boss remove` : Remove a boss from config.
 * `/da boss spawn` : Spawn a boss from config.
 
+Win, Close, Score Stats
+* `/da give <win/close/score> <player> <amount>` : Give to win/close/score players 
+* `/da take <win/close/score> <player> <amount>` : Take win/close/score from the player 
+* `/da reset <win/close/score> <player>` : Reset win/close/score from the player
+* `/da resetall <win/close/score>` : Reset all win/close/score from the data
+
 Items and Tickets
 * `/da ticket` : Shows all the ticket commands.
 * * `/da ticket list` : Shows tickets list.
 * * `/da ticket give <player> <ticket_id> [amount]` : Give player a ticket.
-* * `/da ticket add <ticket_id>` : Add ticket item in your mainhand to ticket.yml.
+* * `/da ticket add <ticket_id>` : Add the ticket item in your mainhand to ticket.yml.
+* * `/da ticket remove <ticket_id>` : Remove the ticket id in ticket.yml.
 * `/da item` : Shows all the item commands.
 * * `/da item list` : Shows all items in item.yml.
 * * `/da item give <player> <item_id> [amount]` : Give player a item.
-* * `/da item add <item_id>` : Add item in your mainhand to items configuration (item.yml).
+* * `/da item add <item_id>` : Add the item in your mainhand to items configuration (item.yml).
+* * `/da item remove <item_id>` : Remove the item id in items configuration (item.yml).
 
 
 ## If you have any questions, contact me on the support channel. Thank you!
