@@ -1,0 +1,10 @@
+* MythicMobs
+* Citizens
+* CorpseReborn
+* PlaceholderAPI
+* MVdWPlaceholderAPI
+* Boss™
+* MMOItems
+* MMOCore
+* SkillAPI
+* EliteBoss
