@@ -11,6 +11,7 @@
     * [Capture area](https://github.com/Snykkk/Dungeons/wiki/Capture-area)
     * [TNT wall break](https://github.com/Snykkk/Dungeons/wiki/TNT-wall-break)
 * Setup
+    * [Main page GUI](https://github.com/Snykkk/Dungeons/wiki/Main-page-GUI)
     * [Setup Video](https://github.com/Snykkk/Dungeons/wiki/Setup-Video)
     * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
 * [PlaceholderAPI](https://github.com/Snykkk/Dungeons/wiki/PlaceholderAPI)
