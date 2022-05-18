@@ -3,3 +3,5 @@
 * SET LOCATION - Set the chest location  by left clicking it
 
 * SET RADIUS - Set the maximum distance a player can be in, in order for the opening of the chest to count. By setting the distance to 3, a player opening the chest from 4 blocks away will not pass the objective.
+
+Example video: https://youtu.be/Ljq0mpgPee8
