@@ -12,3 +12,5 @@
 
 
 * SET AMOUNT - Input the number of identical items you want the player to throw into the hopper
+
+Example video: https://youtu.be/sy3fy5wogdw
