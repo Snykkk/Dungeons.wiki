@@ -6,3 +6,5 @@
 
 
 * SET DISPLAYNAME - Set the message it should say in the scoreboard while the player is attempting the stage
+
+Example video: https://youtu.be/FsofQWAtW_k
