@@ -13,3 +13,5 @@
 
 
 * SET WALL BLOCKTYPE - The plugin does not currently work by locking actual doors but rather, considering a barrier made from blocks, a door. The opening action is removing said blocks for allowing passage. Left click on a block to designate that as the “door.” Keep in mind that any adjacent blocks of the same kind next to the designated block will also be removed.
+
+Example video: https://youtu.be/8tDFDAq0QXk
