@@ -1,5 +1,6 @@
-### Default
+### Permission: dungeon.join
 * `/dungeon join <dungeon>` : Joins specified dungeon.
+### Permission: dungeon.quit
 * `/dungeon quit` : Quits current dungeon.
 
 ### Permission: dungeon.leaderboard
