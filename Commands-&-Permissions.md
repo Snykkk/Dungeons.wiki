@@ -30,18 +30,37 @@
 * `/da wand` : Tool to get block infomation.
 * `/da reload` : Reloads all configurations.
 * `/da help [page]` : Shows all dungeon commands.
+* `/da enable <dungeon name>` : Enable a dungeon.
+* `/da disable <dungeon name>` : Disable a dungeon.
+* `/da start <dungeon name> [stage]` : Force a dungeon to start.
+* `/da stop <dungeon name>` : Force a dungeon to stop.
+* `/da join <player> <dungeon name>` : Force a player to join a dungeon.
+* `/da quit <player> <dungeon name>` : Force a player to quit the current dungeon.
+
+Classes
+* `/da classes` : Shows Classes page GUI.
+* `/da classes list` : Lists classes.
+
+Status
+* `/da status [dungeon name]` : Check status of the dungeon.
+
+Reset
+* `/da resetdelay <player>` : Reset all dungeon delay from the player.
+* `/da resetdelay <player> [dungeon name]` : Reset dungeon delay for the player.
 
 Mobs Creation
-* `/da mob create` : Create a new mob.
-* `/da mob edit` : Open GUI to edit an available mob.
-* `/da mob remove` : Remove a mob from config.
-* `/da mob spawn` : Spawn a mob from config.
+* `/da mob create <mob id>` : Create a new mob.
+* `/da mob edit <mob id>` : Open GUI to edit an available mob.
+* `/da mob remove <mob id>` : Remove a mob from config.
+* `/da mob spawn <mob id>` : Spawn a mob from config.
+* `/da mob kill <mob id>` : Kill the mob id.
 
 Bosses Creation
-* `/da boss create` : Create a new boss.
-* `/da boss edit` : Open GUI to edit an available boss.
-* `/da boss remove` : Remove a boss from config.
-* `/da boss spawn` : Spawn a boss from config.
+* `/da boss create <boss id>` : Create a new boss.
+* `/da boss edit <boss id>` : Open GUI to edit an available boss.
+* `/da boss remove <boss id>` : Remove a boss from config.
+* `/da boss spawn <boss id>` : Spawn a boss from config.
+* `/da boss kill <boss id>` : Kill the boss id.
 
 Win, Close, Score Stats
 * `/da give <win/close/score> <player> <amount>` : Give to win/close/score players 
