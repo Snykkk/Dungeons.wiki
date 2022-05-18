@@ -5,6 +5,7 @@
 
 ### Permission: dungeon.leaderboard
 * `/dungeon top score/win/close/played` : Shows leaderboard.
+* `/dungeon top speedrun <dungeon name>` : Shows speedrun leaderboard.
 
 ### Permission: dungeon.menu
 * `/dungeon menu` : Open menu dungeon list.
