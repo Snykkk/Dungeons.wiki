@@ -10,3 +10,5 @@
 
 
 * SET TIME - Set the amount of time (in seconds) that players must be in the area for the objective to complete.
+
+Example video: https://youtu.be/SbktdqSEeEc
