@@ -12,3 +12,5 @@
 
 
 * SET AMOUNT - Input the number of mobs you want the player to kill
+
+Example video: https://youtu.be/-bkwjE8jh1U
