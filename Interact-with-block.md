@@ -3,3 +3,6 @@
 * SET BLOCK - Set the block location by left clicking or right clicking it
 
 * SET RADIUS - Set the maximum distance a player can be in, in order for the interacting with the block action to count
+
+
+Example video: https://youtu.be/Ge2mhecBzPU
