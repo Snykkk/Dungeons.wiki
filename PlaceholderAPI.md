@@ -14,11 +14,19 @@ These are the PlaceholderAPI placeholders for the Dungeons plugin. They are incl
 
 `%dungeon_{dungeon}_delay%`: the delay is the waiting time to join the dungeon again
 
+`%dungeon_{dungeon}_liveleft%`: Shows the live left of a player in the dungeon
+
+`%dungeon_{dungeon}_scores%`: Current scores of players in the dungeon
+
 
 ### Dungeon placeholders
 `%dungeon_{dungeon}_players%`: Shows the number of players in the dungeon
 
 `%dungeon_{dungeon}_maxplayers%`: Shows the max players in the dungeon
+
+`%dungeon_{dungeon}_progress%`: Shows the progress stage in the dungeon
+
+`%dungeon_{dungeon}_required%`: Shows the required in the dungeon
 
 `%dungeon_{dungeon}_mapname%`: Shows the name of a dungeon map
 
@@ -31,8 +39,6 @@ These are the PlaceholderAPI placeholders for the Dungeons plugin. They are incl
 `%dungeon_{dungeon}_restarting%`: the restarting in the dungeon lobby
 
 `%dungeon_{dungeon}_currentstage%`: Current stage in the dungeon
-
-`%dungeon_{dungeon}_{player}_scores%`: Current scores of players in the dungeon
 
 
 ## If you have any questions, contact me on the support channel. Thank you!
