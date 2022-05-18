@@ -1,4 +1,5 @@
 * [Home](https://github.com/Snykkk/Dungeons/wiki/)
+* [Stages & Objectives](https://github.com/Snykkk/Dungeons/wiki/Stages-&-Objectives)
 * Setup
     * [Setup Video](https://github.com/Snykkk/Dungeons/wiki/Setup-Video)
     * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
