@@ -8,5 +8,14 @@
 
 ![](https://mcfamily.vn/version/premium/background.png)
 ![](https://mcfamily.vn/version/premium/info.png)
+The purpose of this plugin is to allow the user to create highly detailed dungeons, with a multitude of choices when it comes to stages, objectives, mobs and loot generation. Consult this guide whenever you require information about a specific functionality of the plugin.
+
+Primary Features:
+* A multitude of stages that players are required to go through
+* Loot chests with different ways of loot generation
+* Simple but powerful mob editing GUI
+* Set various requirements for dungeon entry
+* Numerous configurable options for each dungeon
+
 ## If you bought the plugin, please join [DISCORD](https://discord.gg/fKmRSnwZD6) to supported
 ![](https://mcfamily.vn/version/premium/footers.png)
