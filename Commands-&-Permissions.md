@@ -1,5 +1,5 @@
 ### Permission: dungeon.scoreboost
-* score boost in the dungeon
+* score boost (2x) in the dungeon
 
 ### Permission: dungeon.join
 * `/dungeon join <dungeon>` : Joins specified dungeon.
