@@ -10,6 +10,9 @@
 ### Permission: dungeon.menu
 * `/dungeon menu` : Open menu dungeon list.
 
+### Permission: dungeon.vault
+* `/dungeon vault` : Open vault dungeon.
+
 ### Permission: dungeon.party
 * `/party info` : Shows infomation your party.
 * `/party leave` : Leave current party.
@@ -40,6 +43,7 @@
 Classes
 * `/da classes` : Shows Classes page GUI.
 * `/da classes list` : Lists classes.
+* `/da classes choose <player> <class>` : Force a player to choose a class.
 
 Status
 * `/da status [dungeon name]` : Check status of the dungeon.
