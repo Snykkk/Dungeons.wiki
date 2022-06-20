@@ -25,7 +25,7 @@
 ### Remove the custom displayname and the custom lore whitelist
 Example:
 
-`
+```
 	EventHandler
 	public void onArenaEnd(ArenaEndEvent event) {
 		Arena arena = event.getArena();
@@ -45,6 +45,6 @@ Example:
 		
 		DungeonSystem.getInstance().getDungeonVaultAPI().setLoreWhitelist(arena, lores);
 	}
-`
+```
 
 ## If you have any questions, contact me on the support channel. Thank you!
