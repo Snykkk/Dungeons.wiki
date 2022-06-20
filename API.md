@@ -26,7 +26,7 @@
 Example:
 
 ```
-	EventHandler
+	@EventHandler
 	public void onArenaEnd(ArenaEndEvent event) {
 		Arena arena = event.getArena();
 		
