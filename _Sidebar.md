@@ -12,6 +12,7 @@
     * [TNT wall break](https://github.com/Snykkk/Dungeons/wiki/TNT-wall-break)
 * Setup
     * [Main page GUI](https://github.com/Snykkk/Dungeons/wiki/Main-page-GUI)
+    * [Create a custom spawner](https://github.com/Snykkk/Dungeons/wiki/Create-a-custom-spawner)
     * [Setup Video](https://github.com/Snykkk/Dungeons/wiki/Setup-Video)
     * [Commands & Permissions](https://github.com/Snykkk/Dungeons/wiki/Commands-&-Permissions)
 * [PlaceholderAPI](https://github.com/Snykkk/Dungeons/wiki/PlaceholderAPI)
