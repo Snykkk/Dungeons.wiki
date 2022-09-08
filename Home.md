@@ -13,6 +13,7 @@
 The purpose of this plugin is to allow the user to create highly detailed dungeons, with a multitude of choices when it comes to stages, objectives, mobs and loot generation. Consult this guide whenever you require information about a specific functionality of the plugin.
 
 Primary Features:
+* Dungeon Instance - multiple dungeons can play at the same time
 * A multitude of stages that players are required to go through
 * Loot chests with different ways of loot generation
 * Simple but powerful mob editing GUI
