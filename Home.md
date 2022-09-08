@@ -19,5 +19,7 @@ Primary Features:
 * Set various requirements for dungeon entry
 * Numerous configurable options for each dungeon
 
+![Dungeon System](https://mcfamily.vn/version/premium/body.png)
+
 ## If you bought the plugin, please join [DISCORD](https://discord.gg/fKmRSnwZD6) to supported
 ![](https://mcfamily.vn/version/premium/footers.png)
