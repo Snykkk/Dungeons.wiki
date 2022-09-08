@@ -3,7 +3,7 @@
 * Set displayname - Sets the name of the dungeon. This is different from the ID that you used when initially creating the dungeon. It will only appear in the scoreboard to the left.
 
 
-* Set ticket - Sets the name of the ticket required for dungeon entry. By using the command /da ticket add <name>, a new ticket will be generated in the ticket.yml file, after which, it can be configured accordingly. There is already an example in the file, a test ticket to serve as guidance for how to edit tickets.
+* Set key - Sets the name of the key required for dungeon entry. By using the dungeon item, create a new item in the items folder, after which, it can be configured accordingly. There is already an example in the file, a test item to serve as guidance for how to edit items.
 
 
 * Set min players - Set the minimum players required for the dungeon to start. It should be noted that unless in a party, two people cannot join the same dungeon at the same time, regardless of how many empty spots there are. 
@@ -16,8 +16,8 @@
 > * Level - set the minimum level required for a player to be able to join the dungeon (you can pair this with a command at the end of the dungeon, to be run, that deducts a certain amount of levels upon finishing the dungeon)
 > * Permission - if you have a plugin that deals with permissions, the dungeon plugin will check for players having a specific permission before allowing them entry
 > * MMOCore Level (Required MMOCore Plugin)
-> * SkillAPI Level (Required SkillAPI Plugin)
-> * SkillAPI Class (Required SkillAPI Plugin)
+> * SkillAPI Level (Required ProSkillAPI Plugin)
+> * SkillAPI Class (Required ProSkillAPI Plugin)
 > * Placeholder (Required PlaceholderAPI Plugin)
 
 
@@ -26,7 +26,6 @@
 
 * Rewards - Upon finishing the dungeon, all players that participated in it will be granted a set of rewards. Currently, the rewards can be of the following types
 > * Dungeon Items - items that can be found and made in the item.yml file of the plugin (this was covered earlier)
-> * Dungeon Tickets - tickets that allow players entry into other dungeons. They can be found in the ticket.yml file of the plugin
 > * MythicMobs Item - items from the MythicMobs plugin
 > * Material Item - vanilla items from Minecraft itself
 > * Command - use command reward from another plugin
